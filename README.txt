@@ -1,0 +1,1 @@
+Upload alle Dateien und den Ordner assets auf deinen Webspace. Lege dein Logo als assets/logo-snap.png ab. Menü und Preise kannst du in script.js ändern.

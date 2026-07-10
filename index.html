@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snap Pizza & Burger Oldenburg – Pizza, Burger & Night Delivery</title>
+  <meta name="description" content="Snap Pizza & Burger Oldenburg – Pizza, Burger, Snacks und Night Delivery in Oldenburg. Jetzt bestellen per WhatsApp, Telefon oder über die offizielle Bestellseite." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>📍 Osterkampsweg 69, 26131 Oldenburg</div>
+      <div>🕒 Heute geöffnet: <strong>17:00 – 02:00 Uhr</strong> &nbsp; | &nbsp; 📞 <a href="tel:+4944136176790">0441 36176790</a></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <div class="brand-logo">
+          <img src="assets/logo-snap.png" alt="Snap Pizza & Burger Logo" />
+        </div>
+        <div class="brand-text">
+          <h1>Snap Pizza & Burger</h1>
+          <p>Night Delivery • Pizza • Burger • Oldenburg</p>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#menu">Speisekarte</a>
+        <a href="#delivery">Lieferung</a>
+        <a href="#contact">Kontakt</a>
+        <a href="#legal">Impressum & Datenschutz</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://www.snappizzaburger.de" target="_blank" rel="noopener">Bestellseite</a>
+        <button class="cart-btn" id="openCartBtn">
+          🛒 Warenkorb
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="mobile-toggle" id="scrollToMenu">Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <div class="eyebrow">🔥 Frisch zubereitet • Schnell geliefert • Night Delivery</div>
+          <h2>Pizza, Burger & Lieblingsgerichte in Oldenburg</h2>
+          <p>
+            Willkommen bei <strong>Snap Pizza & Burger</strong>. Bestelle Pizza, Burger, Pasta,
+            Falafel, Snacks und Getränke bequem online. Für Lieferung, Abholung oder schnelle
+            Bestellung per WhatsApp.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Jetzt Essen auswählen</a>
+            <a href="https://wa.me/491784537752?text=Hallo%20Snap%20Pizza%20%26%20Burger%2C%20ich%20m%C3%B6chte%20gerne%20bestellen." class="btn btn-dark" target="_blank" rel="noopener">Per WhatsApp bestellen</a>
+            <a href="tel:+4944136176790" class="btn btn-ghost">Anrufen</a>
+          </div>
+
+          <div class="hero-features">
+            <div class="feature">
+              <strong>🍕 Pizza & Klassiker</strong>
+              <span>Von Margherita bis BBQ Chicken – heiß und frisch aus dem Ofen.</span>
+            </div>
+            <div class="feature">
+              <strong>🍔 Burger & Menüs</strong>
+              <span>Beef, Chicken und Burger-Menüs mit Pommes und Getränken.</span>
+            </div>
+            <div class="feature">
+              <strong>🚚 Lieferung bis spät</strong>
+              <span>Ideal für Abendessen, Nachtlieferung oder schnelle Abholung.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <div class="logo-card">
+            <img src="assets/logo-snap.png" alt="Snap Pizza & Burger Logo groß" />
+          </div>
+
+          <div class="info-card">
+            <h3>Bestellinfos</h3>
+            <div class="info-list">
+              <div class="info-row">
+                <div class="label">Telefon</div>
+                <div class="value"><a href="tel:+4944136176790">0441 36176790</a></div>
+              </div>
+              <div class="info-row">
+                <div class="label">WhatsApp</div>
+                <div class="value"><a href="https://wa.me/491784537752" target="_blank" rel="noopener">0178 4537752</a></div>
+              </div>
+              <div class="info-row">
+                <div class="label">Abholung</div>
+                <div class="value">möglich</div>
+              </div>
+              <div class="info-row">
+                <div class="label">Lieferung</div>
+                <div class="value">Oldenburg & Umgebung*</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h3>Speisekarte</h3>
+            <p>
+              Diese Upload-Version ist so vorbereitet, dass du Menüartikel, Preise und Kategorien
+              jederzeit in <strong>script.js</strong> ändern kannst.
+            </p>
+          </div>
+        </div>
+
+        <div class="chips" id="categoryFilters">
+          <button class="chip active" data-category="all">Alle</button>
+          <button class="chip" data-category="pizza">Pizza</button>
+          <button class="chip" data-category="burger">Burger</button>
+          <button class="chip" data-category="pasta">Pasta</button>
+          <button class="chip" data-category="snacks">Snacks</button>
+          <button class="chip" data-category="falafel">Falafel</button>
+          <button class="chip" data-category="drinks">Getränke</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="delivery">
+      <div class="container grid-2">
+        <div class="panel">
+          <h3>Lieferung & Abholung</h3>
+          <p class="muted">
+            Du kannst direkt anrufen, über WhatsApp bestellen oder die offizielle Bestellseite
+            nutzen.
+          </p>
+
+          <div class="delivery-list">
+            <div class="delivery-item">
+              <strong>🚚 Lieferung</strong>
+              Lieferung in Oldenburg und je nach Entfernung in umliegende Gebiete. Lieferzeiten
+              und Mindestbestellwerte können abhängig vom Liefergebiet variieren.
+            </div>
+            <div class="delivery-item">
+              <strong>🏪 Abholung</strong>
+              Vorbestellung zur Abholung telefonisch, per WhatsApp oder über die Website möglich.
+            </div>
+            <div class="delivery-item">
+              <strong>💬 WhatsApp-Bestellung</strong>
+              Besonders praktisch für Stammkunden oder Sonderwünsche. Die Bestellung wird direkt
+              an deine WhatsApp-Nummer gesendet.
+            </div>
+          </div>
+
+          <div class="action-row">
+            <a class="btn btn-primary" href="https://wa.me/491784537752?text=Hallo%20Snap%20Pizza%20%26%20Burger%2C%20ich%20m%C3%B6chte%20gerne%20bestellen." target="_blank" rel="noopener">WhatsApp öffnen</a>
+            <a class="btn btn-dark" href="https://www.snappizzaburger.de" target="_blank" rel="noopener">Zur Bestellseite</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Öffnungszeiten</h3>
+          <div class="hours">
+            <div class="hours-row"><span>Montag</span><strong>17:00 – 02:00</strong></div>
+            <div class="hours-row"><span>Dienstag</span><strong>17:00 – 02:00</strong></div>
+            <div class="hours-row"><span>Mittwoch</span><strong>Geschlossen</strong></div>
+            <div class="hours-row"><span>Donnerstag</span><strong>17:00 – 02:00</strong></div>
+            <div class="hours-row"><span>Freitag</span><strong>17:00 – 03:00</strong></div>
+            <div class="hours-row"><span>Samstag</span><strong>17:00 – 03:00</strong></div>
+            <div class="hours-row"><span>Sonntag</span><strong>17:00 – 02:00</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="panel">
+          <h3>Kontakt & Bestellung</h3>
+          <div class="contact-list">
+            <div class="contact-item"><strong>Restaurant</strong>Snap Pizza & Burger</div>
+            <div class="contact-item"><strong>Adresse</strong>Osterkampsweg 69, 26131 Oldenburg</div>
+            <div class="contact-item"><strong>Telefon</strong><a href="tel:+4944136176790">0441 36176790</a></div>
+            <div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/491784537752" target="_blank" rel="noopener">0178 4537752</a></div>
+            <div class="contact-item"><strong>E-Mail</strong><a href="mailto:snap.pizza1@gmail.com">snap.pizza1@gmail.com</a></div>
+          </div>
+
+          <form class="order-form" id="orderForm">
+            <div class="field">
+              <label for="customerName">Name</label>
+              <input id="customerName" type="text" placeholder="Dein Name" required />
+            </div>
+            <div class="field">
+              <label for="customerPhone">Telefon / WhatsApp</label>
+              <input id="customerPhone" type="text" placeholder="z. B. 0170..." required />
+            </div>
+            <div class="field">
+              <label for="customerAddress">Lieferadresse</label>
+              <input id="customerAddress" type="text" placeholder="Straße, Hausnummer, Ort" />
+            </div>
+            <div class="field">
+              <label for="orderType">Bestellart</label>
+              <select id="orderType">
+                <option value="Lieferung">Lieferung</option>
+                <option value="Abholung">Abholung</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="orderMessage">Bestellung / Nachricht</label>
+              <textarea id="orderMessage" placeholder="Schreibe hier deine Bestellung oder Nachricht..."></textarea>
+            </div>
+            <div class="helper">Beim Klick auf „Per WhatsApp senden“ wird die Nachricht an deine WhatsApp-Nummer vorbereitet.</div>
+            <div class="action-row">
+              <button type="button" class="btn btn-primary" id="sendWhatsAppForm">Per WhatsApp senden</button>
+              <a class="btn btn-dark" href="mailto:snap.pizza1@gmail.com">Per E-Mail schreiben</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="map">
+          <iframe title="Snap Pizza & Burger Oldenburg Karte" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Osterkampsweg%2069%2C%2026131%20Oldenburg&z=15&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="legal">
+      <div class="container">
+        <div class="panel">
+          <div class="section-head compact">
+            <div>
+              <h3>Impressum & Datenschutz</h3>
+              <p>Die Daten sind bereits eingetragen und können bei Bedarf in der Datei <strong>index.html</strong> angepasst werden.</p>
+            </div>
+          </div>
+
+          <div class="legal-tabs">
+            <button class="legal-tab active" data-legal="impressum">Impressum</button>
+            <button class="legal-tab" data-legal="datenschutz">Datenschutz</button>
+          </div>
+
+          <div class="legal-panel active" id="legal-impressum">
+            <div class="legal-list">
+              <div class="legal-item">
+                <strong>Angaben gemäß § 5 TMG</strong>
+                Snap Pizza & Burger<br>
+                Inhaber: <strong>Salwan Khaleel Abdi Domo</strong><br>
+                Osterkampsweg 69<br>
+                26131 Oldenburg
+              </div>
+              <div class="legal-item">
+                <strong>Kontakt</strong>
+                Telefon: <a href="tel:+4944136176790">0441 36176790</a><br>
+                E-Mail: <a href="mailto:snap.pizza1@gmail.com">snap.pizza1@gmail.com</a>
+              </div>
+              <div class="legal-item">
+                <strong>Umsatzsteuer-ID</strong>
+                DE364645415
+              </div>
+            </div>
+          </div>
+
+          <div class="legal-panel" id="legal-datenschutz">
+            <div class="legal-list">
+              <div class="legal-item"><strong>Verantwortlicher</strong>Snap Pizza & Burger, Osterkampsweg 69, 26131 Oldenburg, E-Mail: snap.pizza1@gmail.com</div>
+              <div class="legal-item"><strong>Kontaktaufnahme</strong>Wenn Nutzer per E-Mail, Telefon oder WhatsApp Kontakt aufnehmen, werden die übermittelten Daten zur Bearbeitung der Anfrage verarbeitet.</div>
+              <div class="legal-item"><strong>Google Maps</strong>Beim Laden der eingebetteten Karte können Daten an Google übermittelt werden.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Snap Pizza & Burger</strong><br>
+        <span>Pizza • Burger • Night Delivery in Oldenburg</span>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">Speisekarte</a>
+        <a href="#contact">Kontakt</a>
+        <a href="#legal">Impressum</a>
+        <a href="https://www.snappizzaburger.de" target="_blank" rel="noopener">Bestellseite</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a class="floating-whatsapp" href="https://wa.me/491784537752?text=Hallo%20Snap%20Pizza%20%26%20Burger%2C%20ich%20m%C3%B6chte%20gerne%20bestellen." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+    <a class="floating-call" href="tel:+4944136176790" aria-label="Anrufen">📞</a>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div><strong style="font-size:1.15rem;">Dein Warenkorb</strong><br><span class="muted">Auswahl prüfen und per WhatsApp senden</span></div>
+      <button class="btn btn-dark" id="closeCartBtn" style="padding:10px 14px;">Schließen</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer">
+      <div class="empty-cart">Dein Warenkorb ist aktuell leer.</div>
+    </div>
+    <div class="drawer-foot">
+      <div class="summary-row"><span>Zwischensumme</span><strong id="subtotal">0,00 €</strong></div>
+      <div class="summary-row"><span>Lieferkosten</span><strong id="deliveryFee">2,50 €</strong></div>
+      <div class="summary-row total-row"><span>Gesamt</span><strong class="highlight" id="total">2,50 €</strong></div>
+      <button class="btn btn-primary" id="checkoutBtn">Bestellung per WhatsApp senden</button>
+      <div class="helper">Der Warenkorb erstellt eine WhatsApp-Nachricht mit deiner Auswahl.</div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
